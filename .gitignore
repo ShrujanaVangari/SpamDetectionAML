@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+cleaned_dataset.csv
+final_dataset.csv
+
+perfect_spam_model.pkl
+pro_security_model.pkl
